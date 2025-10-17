@@ -1,1 +1,2 @@
 # Titanic-Survival-Prediction-using-Machine-Learning
+<h1>The Titanic survival dataset contains information on passengers from the 1912 sinking, used to predict who survived. Key features include PassengerId, Survived (1 for survived, 0 for not), Pclass (passenger class), Name, Sex, Age, SibSp (number of siblings/spouses), Parch (number of parents/children), Ticket, Fare, Cabin, and Embarked (port of embarkation).</h1>
